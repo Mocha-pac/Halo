@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src https://video-ssl.itunes.apple.com https://*.itunes.apple.com https://*.mzstatic.com">
+<title>Halo Lyrics</title>
+<link rel="stylesheet" href="lyrics.css">
+</head>
+<body class="lay-stack">
+  <div class="bg"><div class="bg-img" id="bgImg"></div><div class="bg-img two" id="bgImg2"></div>
+    <video class="bg-vid" id="bgVid" muted loop playsinline preload="auto"></video></div>
+  <div class="toast" id="toast"></div>
+  <div class="shade"></div>
+  <main class="stage">
+    <div class="art">
+      <div class="cover" id="cover"></div>
+      <div class="meta"><div class="title" id="title"></div><div class="artist" id="artist"></div></div>
+    </div>
+    <div class="lyr" id="lens"></div>
+  </main>
+
+  <div class="panel" id="panel">
+    <div class="pg"><div class="pl">Visual</div><div class="opts" data-key="lyricVisual">
+      <button data-v="cover">Album cover</button><button data-v="video">Music video</button></div></div>
+    <div class="pg"><div class="pl">Layout</div><div class="opts" data-key="lyricLayout">
+      <button data-v="stack"><i class="lay-ic st"></i>Stacked</button>
+      <button data-v="side"><i class="lay-ic sd"></i>Side by side</button>
+      <button data-v="cover"><i class="lay-ic cv"></i>Cover only</button>
+      <button data-v="lyrics"><i class="lay-ic ly"></i>Lyrics only</button></div></div>
+    <div class="pg"><div class="pl">Lyrics style</div><div class="opts" data-key="lyricStyle">
+      <button data-v="lens">Lens</button><button data-v="scroll">Scroll</button><button data-v="karaoke">Karaoke</button>
+      <button data-v="pop">Word pop</button><button data-v="type">Typewriter</button><button data-v="chat">Messages</button><button data-v="stars">Constellation</button></div></div>
+    <div class="pg"><div class="pl">Font</div><div class="opts fonts" data-key="lyricFont" id="fontOpts"></div></div>
+  </div>
+
+  <div class="bar" id="bar">
+    <button data-cmd="prev" title="Previous"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
+    <button data-cmd="toggle" class="big" title="Play / pause"><svg viewBox="0 0 24 24" id="playIcon"><path d="M8 5v14l11-7z"/></svg></button>
+    <button data-cmd="next" title="Next"><svg viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>
+    <span class="sep"></span>
+    <button id="styleBtn" class="txt" title="Layout, style and font">Aa&nbsp; Style</button>
+    <span class="sep"></span>
+    <button data-nudge="-0.25" class="txt" title="Lyrics earlier">−0.25s</button>
+    <span id="offset" class="off">0.00s</span>
+    <button data-nudge="0.25" class="txt" title="Lyrics later">+0.25s</button>
+    <span class="sep"></span>
+    <button id="closeBtn" class="txt" title="Close (Esc)">Close</button>
+  </div>
+<script src="lyrics.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "halo",
+  "productName": "Halo",
+  "version": "1.0.0",
+  "description": "Screen-edge glow coloured by the album art of what you're playing, pulsing with the beat.",
+  "main": "main.js",
+  "private": true,
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "33.2.1" }
+}
