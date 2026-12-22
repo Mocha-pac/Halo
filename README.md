@@ -58,6 +58,11 @@ Settings and caches are stored in `%APPDATA%\halo`.
 
 Lyrics come from [LRCLIB](https://lrclib.net). Covers and preview videos come from the iTunes Search API.
 
+## Contributors
+
+- [Muhammed Aksam](https://github.com/Mocha-pac): developer
+- [Stelvin Pinto](https://github.com/StElViN-bot): design assets, feature ideas and UI feedback
+
 ## License
 
 ISC
